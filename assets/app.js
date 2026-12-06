@@ -82,6 +82,20 @@
   addEventListener('resize', tick); tick();
   const up = $('.fab .up'); if (up) up.addEventListener('click', () => scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }));
 
+
+  /* review carousel */
+  const car = $('.car');
+  if (car) {
+    const tr = $('.track', car), sl = $$('.slide', car), cnt = $('.cnt', car), pv = $('.prev', car), nx = $('.next', car);
+    const idx = () => { let b = 0, m = 1e9; sl.forEach((s, i) => { const d = Math.abs(s.offsetLeft - tr.offsetLeft - tr.scrollLeft); if (d < m) { m = d; b = i; } }); return b; };
+    const upd = () => { const i = idx(); cnt.textContent = `${i + 1} / ${sl.length}`; pv.disabled = tr.scrollLeft < 4; nx.disabled = tr.scrollLeft + tr.clientWidth >= tr.scrollWidth - 4; };
+    const go = d => { const i = Math.max(0, Math.min(sl.length - 1, idx() + d)); tr.scrollTo({ left: sl[i].offsetLeft - tr.offsetLeft, behavior: reduce ? 'auto' : 'smooth' }); };
+    pv.addEventListener('click', () => go(-1)); nx.addEventListener('click', () => go(1));
+    tr.addEventListener('scroll', () => requestAnimationFrame(upd), { passive: true });
+    tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+    addEventListener('resize', upd); upd();
+  }
+
   /* ship checklist */
   const ship = $('.ship');
   if (ship) new IntersectionObserver((es, o) => es.forEach(e => {
@@ -118,7 +132,7 @@
       if (f.title.value.trim()) lines.push(`Project: ${f.title.value.trim()}`);
       lines.push('', f.brief.value.trim());
       st.textContent = 'Opening WhatsApp with your message ready. Press send there to submit it.';
-      open('https://wa.me/917411865585?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+      open('https://wa.me/917411865586?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
     });
     form.addEventListener('input', e => { if (e.target.getAttribute('aria-invalid') === 'true') set(e.target, ''); });
   }

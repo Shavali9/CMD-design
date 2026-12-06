@@ -6,9 +6,12 @@ import math, os, html
 DOMAIN = "https://pixel-perfect-peek-384.lovable.app"
 ADDR_LINES = "#6, First Floor, 30th Cross, Swagath Rd, 4th T Block East, Jayanagar, Bengaluru, Karnataka 560011"
 MAP = "https://www.google.com/maps/search/?api=1&query=" + "CMD+Designers+%26+Printers+%236+First+Floor+30th+Cross+Swagath+Rd+4th+T+Block+East+Jayanagar+Bengaluru+560011"
-PHONE, PHONE_TEL, WA = "+91 74118 65585", "+917411865585", "https://wa.me/917411865585?text=" + "Hello%20CMD%20Designers%20%26%20Printers%2C%20I%20would%20like%20to%20enquire%20about%20your%20services."
+PHONE, PHONE_TEL, WA = "+91 74118 65586", "+917411865586", "https://wa.me/917411865586?text=" + "Hello%20CMD%20Designers%20%26%20Printers%2C%20I%20would%20like%20to%20enquire%20about%20your%20services."
 OUT = os.path.dirname(os.path.abspath(__file__))
 E = html.escape
+import datetime
+FOUNDED = 2014
+YEARS = datetime.date.today().year - FOUNDED
 
 ARROW = '<svg class="arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 10h13M11 4l6 6-6 6"/></svg>'
 
@@ -18,7 +21,7 @@ SERVICES = {
   title="Graphic Design in Bengaluru | CMD Designers & Printers",
   desc="Logo and identity design, print-ready artwork, brochures, social creatives and packaging art from CMD in Bengaluru.",
   h=["Make it", "look like", "you."], lead="Identity and artwork, built to survive the press.",
-  items=[("Logo & identity","A mark and the rules around it."),("Print-ready artwork","Bleed, trim and colour set up for production."),("Brochures & flyers","Folded, stapled or single-sheet layouts."),("Social creatives","Posts and ads cut to each platform."),("Packaging & label art","Dielines to shelf-ready design."),("Digital invitation cards","Shareable cards for weddings and events.")],
+  items=[("Logo & identity","A mark and the rules around it."),("3D design work","Dimensional mock-ups before anything is made."),("Print-ready artwork","Bleed, trim and colour set up for production."),("Brochures & flyers","Folded, stapled or single-sheet layouts."),("Social creatives","Posts and ads cut to each platform."),("Packaging & label art","Dielines to shelf-ready design."),("Digital invitation cards","Shareable cards for weddings and events.")],
   uses=["Start-ups","Shops","Weddings","Product labels","Campaigns"],
   why=[("Design that knows print","The people laying out your artwork also run the press."),("One file, many outputs","The same identity flows to signage, gifts and screens."),("You stay in the loop","Share a rough idea or a full brief. We start from either.")],
   faqs=[("Can you work from my existing logo?","Yes. Send the file you have and we will check it for print."),("Do I get the source files?","Ask when you brief us and we will confirm what is included."),("Can design and printing be one job?","Yes. It is the same team, so artwork goes straight to production.")],
@@ -27,8 +30,8 @@ SERVICES = {
   name="Printing & publishing", color="var(--c)", img="flex", short="Flex to diaries, wide-format to pocket-size.",
   title="Printing Services in Bengaluru | Flex, Digital, T-shirt | CMD",
   desc="Flex printing, digital printing, T-shirt and mug printing, diaries, bill books, letterheads and packing tapes from CMD in Bengaluru.",
-  h=["Big print.", "Small print.", "Clean print."], lead="From a hoarding to a visiting card.",
-  items=[("Flex banners & hoardings","Wide-format outdoor and display print."),("Digital printing","Short runs of sharp colour on paper."),("T-shirt printing","Your artwork on apparel."),("Mug & sipper printing","Drinkware with a custom print."),("Diaries & notebooks","Branded, bound, ready to gift or sell."),("Bill books, letterheads & envelopes","The paperwork your business runs on."),("Printed packing tapes","Branding on every parcel."),("Brochures, flyers & posters","Paper that gets handed over."),("Visiting cards","Small format, first impression.")],
+  h=["Big print.", "Small print.", "Clean print."], lead="From a flex banner to a visiting card.",
+  items=[("Flex banners","Wide-format outdoor and display print."),("Digital printing","Short runs of sharp colour on paper."),("T-shirt printing","Your artwork on apparel."),("Mug & sipper printing","Drinkware with a custom print."),("Diaries & notebooks","Branded, bound, ready to gift or sell."),("Bill books, letterheads & envelopes","The paperwork your business runs on."),("Printed packing tapes","Branding on every parcel."),("Brochures, flyers & posters","Paper that gets handed over."),("Visiting cards","Standard, die-cut and round-cut."),("Stickers & wall calendars","Cut to shape, printed to hang or stick."),("Photo printing","Your pictures on paper, sharp and true.")],
   uses=["Shops & showrooms","Offices","Events","Teams & uniforms","Parcels"],
   why=[("Wide and small, one shop","Large-format and stationery under the same roof."),("Artwork checked first","Files are reviewed before anything goes on the machine."),("Say what it is for","Tell us the use and we suggest the stock and finish.")],
   faqs=[("Can I print from my own design?","Yes. Send the artwork and we will confirm it is ready for press."),("Do you print small quantities?","Share the quantity in your enquiry and we will confirm what is possible."),("Can you match my brand colours?","Send a reference or swatch with your brief.")],
@@ -38,7 +41,7 @@ SERVICES = {
   title="Signage & Event Branding in Bengaluru | LED, 3D Acrylic | CMD",
   desc="3D acrylic and LED sign boards, notice boards, canopies, promotional tables, umbrellas and event branding by CMD in Bengaluru.",
   h=["Be seen.", "Be found.", "Be known."], lead="Signs that work at noon and at night.",
-  items=[("3D acrylic signboards","Raised letters with a dimensional finish."),("LED sign boards","Illuminated boards that carry after dark."),("Glow & non-lit boards","Front-lit or plain, to suit the site."),("Notice boards","Pin, write or display in an office or school."),("Canopies","Pop-up stalls in your colours."),("Promotional tables","Branded counters for activations."),("Umbrella printing","Shade with your name on it."),("Roll-ups & A-stands","Portable display, quick to set."),("Event & exhibition branding","Backdrops, stalls and counters that match."),("Vinyl & frosted glass","Cut lettering and privacy film for glass.")],
+  items=[("3D acrylic signboards","Raised letters with a dimensional finish."),("LED sign boards","Illuminated boards that carry after dark."),("Glow & non-lit boards","Front-lit or plain, to suit the site."),("Notice boards","Pin, write or display in an office or school."),("Canopy tents","Pop-up stalls in your colours."),("Promotional tables","Branded counters for activations."),("Umbrella printing","Shade with your name on it."),("Standees, roll-ups & A-stands","Portable display, quick to set."),("Event & exhibition branding","Backdrops, stalls and counters that match."),("Vinyl & frosted glass","Cut lettering and privacy film for glass.")],
   uses=["Storefronts","Offices","Exhibitions","Launches","Campuses"],
   why=[("Design to install thinking","We plan how it is made and where it will be seen."),("A set, not scraps","Canopy, counter and standee share one look."),("Light and material matter","We discuss illumination and finish before cutting.")],
   faqs=[("Can you brand an entire event stall?","Yes: canopy, table, standees and printed pieces as one set."),("Do you make LED boards?","Yes. Tell us the size and location in your enquiry."),("Can you cut vinyl for glass?","Yes. Lettering and frosted film are both cut to your design.")],
@@ -76,14 +79,16 @@ SERVICES = {
 }
 ORDER = ["printing","signage-branding","gifts-merchandise","graphic-design","web-development","video-production"]
 
-def scallop():
-    pts = []
-    for i in range(0, 361):
-        t = math.radians(i - 90)
-        r = 116 + 7 * math.cos(12 * math.radians(i))
-        pts.append(f"{300 + r*math.cos(t):.1f},{220 + r*math.sin(t):.1f}")
-    return "M" + " L".join(pts) + "Z"
+def _mark():
+    t=open("logo-mark.svg").read()
+    t=t[t.index('<g id="Layer_1-2"'):t.rindex('</svg>')]
+    t=t.replace('class="cls-1"','fill="#ef7f1a" fill-rule="evenodd"').replace('class="cls-2"','fill="#b0cb1f" fill-rule="evenodd"')
+    return t
+MARK=_mark()
 
+def scallop():
+    r = 124
+    return f"M300,{220-r} A{r},{r} 0 1 1 300,{220+r} A{r},{r} 0 1 1 300,{220-r}Z"
 def head(title, desc, path, d, extra=""):
     p = "../" * d
     return f'''<!DOCTYPE html>
@@ -114,13 +119,13 @@ def header(d, active=""):
 def footer(d):
     p = "../" * d
     sv = "".join(f'<li><a href="{p}services/{s}.html">{E(SERVICES[s]["name"])}</a></li>' for s in ORDER)
-    ld = f'''<script type="application/ld+json">{{"@context":"https://schema.org","@type":"LocalBusiness","name":"CMD Designers & Printers","url":"{DOMAIN}","telephone":"{PHONE_TEL}","address":{{"@type":"PostalAddress","streetAddress":"#6, First Floor, 30th Cross, Swagath Rd, 4th T Block East, Jayanagar","addressLocality":"Bengaluru","addressRegion":"Karnataka","postalCode":"560011","addressCountry":"IN"}}}}</script>'''
+    ld = f'''<script type="application/ld+json">{{"@context":"https://schema.org","@type":"LocalBusiness","name":"CMD Designers & Printers","url":"{DOMAIN}","telephone":"{PHONE_TEL}","address":{{"@type":"PostalAddress","streetAddress":"#6, First Floor, 30th Cross, Swagath Rd, 4th T Block East, Jayanagar","addressLocality":"Bengaluru","addressRegion":"Karnataka","postalCode":"560011","addressCountry":"IN"}},"foundingDate":"{FOUNDED}"}}</script>'''
     return f'''<footer class="foot"><div class="wrap"><div class="fgrid">
 <div><a href="{p}index.html"><img class="logo" src="{p}logo.svg" alt="CMD Designers &amp; Printers" width="160" height="56"></a><p style="max-width:30ch">Print, signage, gifts, web and video. One studio in Bengaluru.</p></div>
 <div><h4>Services</h4><ul>{sv}</ul></div>
 <div><h4>Studio</h4><ul><li><a href="{p}about.html">About</a></li><li><a href="{p}portfolio.html">Work</a></li><li><a href="{p}contact.html">Get a quote</a></li><li><a href="{p}sitemap.xml">Sitemap</a></li></ul></div>
 <div><h4>Talk to us</h4><ul><li><a href="tel:{PHONE_TEL}">{PHONE}</a></li><li><a href="{WA}" rel="noopener">WhatsApp</a></li><li><a href="{MAP}" target="_blank" rel="noopener" style="align-items:flex-start;line-height:1.4;padding:6px 0">#6, First Floor, 30th Cross, Swagath Rd, 4th T Block East, Jayanagar, Bengaluru 560011</a></li></ul></div></div>
-<div class="fbase"><span>© 2026 CMD Designers &amp; Printers</span><span>Everything creative · printed · digital</span></div></div></footer>
+<div class="fbase"><span>© 2026 CMD Designers &amp; Printers · Since {FOUNDED}</span><span>Everything creative · printed · digital</span></div></div></footer>
 <div class="fab"><button class="up" type="button" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M10 17V4M4 10l6-6 6 6"/></svg></button>
 <a class="wa" href="{WA}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.100l-.8 1c-.1.200-.3.200-.5.100-.7-.3-1.500-.8-2.100-1.400-.6-.6-1-1.200-1.300-1.800 0-.2 0-.3.100-.4l.4-.5.200-.4v-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.100-.6.300-.6.600-.9 1.300-.9 2.100.1 1 .5 1.900 1.100 2.700 1.300 1.700 2.900 3 4.900 3.700.600.200 1.200.300 1.800.200.800-.100 1.700-.700 1.900-1.400.100-.300.100-.700.100-.800-.100-.1-.300-.2-.5-.3z"/></svg></a></div>
 {ld}<script src="{p}assets/app.js" defer></script></body></html>'''
@@ -144,6 +149,17 @@ def fix(s, d):
     return s.replace("IMGP", "../" * d + "img/")
 
 # ---------------- HOME ----------------
+REVIEWS = [
+ ("Prompt service, neat design, and good print quality at a reasonable price. Would be happy to work with them again.", "Pratima Rao", "Google"),
+ ("I came here with small keychains and wanted a QR code sticker to be pasted on them. It was done instantly in just 5 minutes! The quality of the sticker was excellent, and even at such a tiny size, the QR code scanned perfectly.", "Zufishan Esan", "Google"),
+ ("Reliable store, I got over 500 stickers printed from here and got it within two hours. Highly recommend.", "Masooda Muskan", "Google"),
+ ("Very nice service with excellent designs. The team was professional, helpful, and showed great behavior throughout the process.", "Suresh S", "Google"),
+ ("Awesome place, they get the work done really professionally, very reasonable prices and creative designers, and can do the task on urgent basis if need.", "Justdial reviewer", "Justdial, January 2020"),
+]
+STAR = '<svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.6 5.6 6 .7-4.5 4.1 1.2 6L10 14.9 4.7 17.900l1.2-6L1.400 7.800l6-.7z" fill="currentColor"/></svg>'
+rev = "".join(f'<li class="slide"><figure><span class="stars" role="img" aria-label="5 out of 5 stars">{STAR*5}</span><blockquote>{E(q)}</blockquote><figcaption><b>{E(n)}</b><span>{E(src)}</span></figcaption></figure></li>' for q,n,src in REVIEWS)
+nrev = len(REVIEWS)
+
 def home():
     d = 0
     jobs = [("printing","Printing","Flex · T-shirts · Mugs · Stationery","stationery","Printed stationery"),
@@ -164,6 +180,8 @@ def home():
 <span class="tag mono">Showreel</span><button class="vbtn" type="button" aria-label="Pause video"></button></div></div></div>
 <div class="marq" aria-hidden="true"><div>{marq}{marq}</div></div><div class="cmykbar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div></section>
 
+<section class="since"><div class="wrap"><span class="yr d" aria-hidden="true">{FOUNDED}</span><div><span class="eyebrow">Established {FOUNDED}</span><p class="d d-m">{YEARS} years<br>on the press<i class="o">.</i></p><p class="sub">Printing, signage and design from Jayanagar, Bengaluru since {FOUNDED}.</p></div></div></section>
+
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="eyebrow">What we do</span><h2 class="d d-l">Four ways in.</h2></div><div class="jobs">{jrows}</div></div></section>
 
 <section class="plot dark" aria-label="Vinyl cutting"><div class="stick"><div class="copy"><span class="eyebrow">Vinyl &amp; stickers</span>
@@ -175,14 +193,13 @@ def home():
 <rect x="40" y="40" width="520" height="360" rx="6" fill="#EF7F1B"/>
 <path id="hole" d="{scallop()}" fill="#ECECE6" style="opacity:0"/>
 <path d="{scallop()}" fill="none" stroke="rgba(21,21,19,.22)" stroke-width="2" stroke-dasharray="4 5"/>
-<g id="badge"><path d="{scallop()}" fill="#EF7F1B"/><path d="M170 220a130 130 0 0 1 260 0" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="14" stroke-linecap="round" transform="translate(0,-6)"/>
-<text x="300" y="248" text-anchor="middle" font-family="Archivo,Impact,sans-serif" font-weight="900" font-size="104" fill="#151513" style="font-stretch:70%" textLength="190" lengthAdjust="spacingAndGlyphs">CMD</text></g>
+<g id="badge"><path d="{scallop()}" fill="#F7F7F4"/><g transform="translate(300 220) scale(.6) translate(-195.29 -195.29)">{MARK}</g></g>
 <path id="cut" d="{scallop()}" fill="none" stroke="#151513" stroke-width="3.5" stroke-linecap="round" stroke-dashoffset="0"/>
 <g id="rail"><rect x="0" y="-5" width="600" height="10" fill="#151513" opacity=".9"/></g>
 <g id="head"><rect x="-13" y="-30" width="26" height="30" rx="3" fill="#151513" stroke="#fff" stroke-width="2"/><path d="M-3 0h6l-3 9z" fill="#00AEEF"/></g></svg></div></section>
 
 <section class="sec"><div class="wrap flexp"><div><span class="eyebrow">Large format</span><h2 class="d d-l" style="margin:18px 0 22px">Wide.<br>Wall to<br>wall<i class="o">.</i></h2>
-<ul class="list"><li>Flex banners <span>Outdoor</span></li><li>Hoardings <span>Roadside</span></li><li>Roll-ups &amp; A-stands <span>Portable</span></li><li>Posters <span>Indoor</span></li></ul></div>
+<ul class="list"><li>Flex banners <span>Outdoor</span></li><li>Roll-ups &amp; A-stands <span>Portable</span></li><li>Posters <span>Indoor</span></li></ul></div>
 <div class="press"><div class="raw"></div>{img("flex","A wide-format printer feeding a vivid printed banner","",True)}<div class="head" aria-hidden="true"><i></i><i></i><i></i><i></i></div><span class="scale"></span><span class="lab mono">Printing…</span></div></div></section>
 
 <section class="sec dev dark"><div class="wrap grid"><div><span class="eyebrow" style="color:var(--lime)">Web development</span>
@@ -204,8 +221,13 @@ def home():
 <section class="sec" style="background:#fff;border-block:3px solid var(--ink)"><div class="wrap"><div class="sec-head"><span class="eyebrow">How a job runs</span><h2 class="d d-l">Brief to box.</h2></div>
 <div class="steps"><div class="step"><h3>Brief</h3><p>Tell us the idea, the use, the deadline.</p></div><div class="step"><h3>Design</h3><p>Concepts and proofs you can mark up.</p></div><div class="step"><h3>Produce</h3><p>Press, plotter, laser or code.</p></div><div class="step"><h3>Deliver</h3><p>Checked, packed or launched.</p></div></div></div></section>
 
+<section class="sec proof"><div class="wrap"><div class="sec-head"><span class="eyebrow">Customers</span><h2 class="d d-l">4.8 stars<i class="o">.</i></h2></div>
+<div class="proof-grid"><div class="score"><b>4.8</b><span>159 of 178 Google reviews are five stars. 179 ratings on Justdial.</span><div class="srcs"><a class="btn" href="https://www.google.com/maps/place/CMD+Designers+and+Printers/@12.9284145,77.5919705,17z" target="_blank" rel="noopener">Google reviews</a><a class="btn" href="https://www.justdial.com/Bangalore/Cmd-Designers-And-Printers-Opposite-Swagath-Garuda-Mall-Jayanagar-4th-T-Block/080PXX80-XX80-151019182622-Y1Z5_BZDET" target="_blank" rel="noopener">Justdial</a></div></div>
+<div class="car" role="region" aria-roledescription="carousel" aria-label="Customer reviews"><ul class="track" tabindex="0">{rev}</ul>
+<div class="ctrl"><button type="button" class="prev" aria-label="Previous review"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M17 10H4M9 4l-6 6 6 6"/></svg></button><span class="cnt mono" aria-live="polite">1 / {nrev}</span><button type="button" class="next" aria-label="Next review">{ARROW}</button></div></div></div></div></section>
+
 <section class="sec"><div class="wrap faq-grid"><div><span class="eyebrow">Questions</span><h2 class="d d-l" style="margin-top:18px">Ask<br>first<i class="o">.</i></h2></div>
-<div class="faq">{faq([("How do I get a quote?","Use the form or message us on WhatsApp. Say what you need and where it will be used."),("Can you work from my artwork?","Yes. Send your files and we check them before they go to production."),("Do you design as well as print?","Yes. Design, print, signage and digital work are all handled by one team."),("Can I send reference photos or files?","Yes. Share them on WhatsApp with your enquiry."),("Can print and web be one project?","Yes. Your brand can run across signage, stationery, site and video."),("Can you make a custom wedding invitation video?","Yes. Share names, dates, photos and style ideas.")])}</div></div></section>
+<div class="faq">{faq([("How do I get a quote?","Use the form or message us on WhatsApp. Say what you need and where it will be used."),("Can you work from my artwork?","Yes. Send your files and we check them before they go to production."),("Do you design as well as print?","Yes. Design, print, signage and digital work are all handled by one team."),("Do you deliver or work on site?","Yes. Delivery and onsite service are both available, and you can place an order on WhatsApp."),("Can I send reference photos or files?","Yes. Share them on WhatsApp with your enquiry."),("Can print and web be one project?","Yes. Your brand can run across signage, stationery, site and video."),("Can you make a custom wedding invitation video?","Yes. Share names, dates, photos and style ideas.")])}</div></div></section>
 {cta_band(d)}
 </main>{footer(d)}'''
     write("index.html", head("CMD Designers & Printers | Print, Signage, Web & Video in Bengaluru","Printing, signage, personalised gifts, web development and video production from one studio in Bengaluru.","index.html",0)+fix(body,0))
@@ -254,7 +276,7 @@ def about():
 <h1 class="d d-xl reg" style="margin:18px 0 22px;font-size:clamp(3.4rem,10.5vw,9.5rem)">Ink.<br>Steel.<br>Pixels<i class="o">.</i></h1><p class="lead">A Bengaluru studio that makes things you can hold and things you can click.</p></div>{img("plotter","A cutting plotter working on orange vinyl","pic",False)}</div></section>
 <div class="cmykbar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <section class="sec"><div class="wrap cols2"><div><span class="eyebrow">Who we are</span><h2 class="d d-m" style="margin-top:16px">One roof,<br>two crafts.</h2></div>
-<div><p class="lead" style="max-width:46ch">CMD Designers &amp; Printers combines a print and signage workshop with a design and digital team. The same studio that cuts your vinyl can build your website and cut your launch film.</p></div></div></section>
+<div><p class="lead" style="max-width:46ch">CMD Designers &amp; Printers combines a print and signage workshop with a design and digital team. The same studio that cuts your vinyl can build your website and cut your launch film.</p><p class="lead" style="max-width:46ch;margin-top:18px"><b>Established {FOUNDED}.</b> {YEARS} years of print, signage and design for Jayanagar and the rest of Bengaluru.</p></div></div></section>
 <section class="sec" style="background:#fff;border-block:3px solid var(--ink)"><div class="wrap"><div class="sec-head"><span class="eyebrow">How we work</span><h2 class="d d-l">Three habits.</h2></div><div class="cards3">
 <div class="card rv"><h3>Press-room care</h3><p>Check the file, check the proof, check the finish.</p></div>
 <div class="card rv"><h3>Studio taste</h3><p>Type, colour and spacing decided on purpose.</p></div>
